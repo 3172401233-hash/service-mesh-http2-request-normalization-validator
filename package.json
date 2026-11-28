@@ -1,0 +1,14 @@
+{
+  "name": "service-mesh-http2-request-normalization-validator",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline validator for HTTP/2 request normalization differences between proxy and upstream",
+  "main": "src/validate.js",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node src/cli.js"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
